@@ -39,6 +39,14 @@ git clone https://github.com/zarnuq/pweq ~/.local/src/pweq
 ln -s ~/.local/src/pweq/pweq-gen.py ~/.local/bin/pweq-gen.py
 ```
 
+If you manage dotfiles with GNU Stow, you can let it own the symlink instead
+(stow's default ignore list skips the README/LICENSE/.git, so only the script
+is linked):
+
+```bash
+stow --dir ~/.local/src --target ~/.local/bin pweq
+```
+
 ## Usage
 
 ```bash
