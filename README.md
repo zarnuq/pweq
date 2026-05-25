@@ -30,10 +30,19 @@ and are huge and per-machine. `pweq` lets you:
   - Fedora: `dnf install python3-tkinter`
 - `pw-dump` (ships with PipeWire) for the sink auto-detector.
 
+## Install
+
+It's a single file — clone and run it, or symlink it onto your `PATH`:
+
+```bash
+git clone https://github.com/zarnuq/pweq ~/.local/src/pweq
+ln -s ~/.local/src/pweq/pweq-gen.py ~/.local/bin/pweq-gen.py
+```
+
 ## Usage
 
 ```bash
-./pweq-gen.py
+pweq-gen.py        # or ./pweq-gen.py from the clone
 ```
 
 1. **Draw the curve.** Each dot is a band. Drag it up/down to set gain (the
